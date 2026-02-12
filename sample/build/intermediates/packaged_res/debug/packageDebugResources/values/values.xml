@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RainbowNative Sample</string>
+    <style name="Theme.RainbowNativeSample" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#6C5CE7</item>
+        <item name="colorPrimaryDark">#5A4BD1</item>
+        <item name="colorAccent">#00D2FF</item>
+    </style>
+</resources>

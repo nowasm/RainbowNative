@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Trust Wallet logo simplified - blue shield -->
+    <path
+        android:fillColor="#3375BB"
+        android:pathData="M24,4C24,4 8,10 8,10v14c0,10 16,20 16,20s16,-10 16,-20V10S24,4 24,4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,12c0,0 -10,4 -10,4v10c0,6 10,13 10,13s10,-7 10,-13V16S24,12 24,12z" />
+    <path
+        android:fillColor="#3375BB"
+        android:pathData="M24,18c0,0 -5,2 -5,2v6c0,3.5 5,7.5 5,7.5s5,-4 5,-7.5V20S24,18 24,18z" />
+</vector>

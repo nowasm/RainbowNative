@@ -1,0 +1,29 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.aspect.rainbownative" >
+4
+5    <uses-sdk android:minSdkVersion="23" />
+6
+7    <uses-permission android:name="android.permission.INTERNET" />
+7-->D:\work\tokenNoFlash\RainbowNative\rainbownative\src\main\AndroidManifest.xml:4:5-67
+7-->D:\work\tokenNoFlash\RainbowNative\rainbownative\src\main\AndroidManifest.xml:4:22-64
+8
+9    <!-- Query wallet apps to check if installed -->
+10    <queries>
+10-->D:\work\tokenNoFlash\RainbowNative\rainbownative\src\main\AndroidManifest.xml:7:5-14:15
+11
+12        <!-- OKX Wallet -->
+13        <package android:name="com.okinc.okex.gp" />
+13-->D:\work\tokenNoFlash\RainbowNative\rainbownative\src\main\AndroidManifest.xml:9:9-53
+13-->D:\work\tokenNoFlash\RainbowNative\rainbownative\src\main\AndroidManifest.xml:9:18-50
+14        <!-- Trust Wallet -->
+15        <package android:name="com.wallet.crypto.trustapp" />
+15-->D:\work\tokenNoFlash\RainbowNative\rainbownative\src\main\AndroidManifest.xml:11:9-62
+15-->D:\work\tokenNoFlash\RainbowNative\rainbownative\src\main\AndroidManifest.xml:11:18-59
+16        <!-- Coinbase Wallet -->
+17        <package android:name="org.toshi" />
+17-->D:\work\tokenNoFlash\RainbowNative\rainbownative\src\main\AndroidManifest.xml:13:9-45
+17-->D:\work\tokenNoFlash\RainbowNative\rainbownative\src\main\AndroidManifest.xml:13:18-42
+18    </queries>
+19
+20</manifest>

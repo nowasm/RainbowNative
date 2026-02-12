@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Coinbase logo simplified - blue circle with white C-shape -->
+    <path
+        android:fillColor="#0052FF"
+        android:pathData="M24,4A20,20 0,1 1,24,44A20,20 0,1 1,24,4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,12A12,12 0,1 1,24,36A12,12 0,1 1,24,12z" />
+    <path
+        android:fillColor="#0052FF"
+        android:pathData="M24,17A7,7 0,1 1,24,31A7,7 0,1 1,24,17z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,21h8v6h-8z" />
+</vector>

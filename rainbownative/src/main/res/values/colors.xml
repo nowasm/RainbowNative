@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand colors -->
+    <color name="rainbow_primary">#6C5CE7</color>
+    <color name="rainbow_primary_dark">#5A4BD1</color>
+    <color name="rainbow_accent">#00D2FF</color>
+
+    <!-- Background colors -->
+    <color name="rainbow_bg_sheet">#FFFFFF</color>
+    <color name="rainbow_bg_item">#F8F9FA</color>
+    <color name="rainbow_bg_item_pressed">#E9ECEF</color>
+
+    <!-- Text colors -->
+    <color name="rainbow_text_primary">#212529</color>
+    <color name="rainbow_text_secondary">#6C757D</color>
+    <color name="rainbow_text_hint">#ADB5BD</color>
+
+    <!-- Status colors -->
+    <color name="rainbow_success">#00C853</color>
+    <color name="rainbow_error">#FF5252</color>
+    <color name="rainbow_warning">#FFC107</color>
+
+    <!-- Divider -->
+    <color name="rainbow_divider">#E9ECEF</color>
+
+    <!-- Sheet handle -->
+    <color name="rainbow_handle">#DEE2E6</color>
+</resources>

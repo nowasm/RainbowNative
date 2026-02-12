@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rainbow_title_connect">Connect Wallet</string>
+    <string name="rainbow_subtitle_connect">Choose a wallet to connect</string>
+    <string name="rainbow_connecting">Connecting…</string>
+    <string name="rainbow_connecting_to">Connecting to %s…</string>
+    <string name="rainbow_connected">Connected</string>
+    <string name="rainbow_not_installed">Not installed</string>
+    <string name="rainbow_install">Install</string>
+    <string name="rainbow_cancel">Cancel</string>
+    <string name="rainbow_disconnect">Disconnect</string>
+    <string name="rainbow_retry">Retry</string>
+    <string name="rainbow_error_title">Connection Error</string>
+    <string name="rainbow_open_wallet">Open %s to approve</string>
+</resources>
